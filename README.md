@@ -12,8 +12,6 @@
 
 An end-to-end MLOps research project for streaming classification under concept drift. It includes a real deployable system, a research contribution, experiment tracking, monitoring dashboards, CI/CD automation, an IEEE paper, screenshots, and a demo video.
 
-Repository: [github.com/abubakarshahid16/drift-aware-mlops-pipeline](https://github.com/abubakarshahid16/drift-aware-mlops-pipeline)
-
 ## Elevator Pitch
 
 Production ML models fail when the world changes. This project builds a complete MLOps pipeline that detects concept drift, exposes drift through Prometheus/Grafana, logs model experiments in MLflow, and triggers adaptive model reloads. The research contribution is **HybridDD**, a detector that combines performance drift and distribution drift signals.
@@ -312,7 +310,3 @@ Full rubric mapping: [docs/RUBRIC_MAPPING.md](docs/RUBRIC_MAPPING.md)
 ## Important Note
 
 The checked-in result files are suitable for fast review and smoke validation. The paper includes representative full-benchmark values, and the full benchmark command is provided for reproducibility. For a final publication-style submission, rerun the full benchmark and commit the refreshed `experiments/results/*` files.
-
-## License
-
-MIT
